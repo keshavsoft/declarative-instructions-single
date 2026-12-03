@@ -216,6 +216,14 @@ var e = {
 		sourcePath: "$.data.items",
 		templateKey: "buildMenuCardItemTemplate",
 		func: "fromCollection"
+	},
+	buildHeaderNavItems: {
+		type: "single",
+		narration: "Build header navigation list items",
+		destinationPath: { jsonPath: "$.base..*[?@.attributes['data-role'] == 'header-nav-list'].children" },
+		sourcePath: "$.data.items",
+		templateKey: "buildHeaderNavItemTemplate",
+		func: "fromCollection"
 	}
 }, t = e;
 export { t as default, e as instructions };
