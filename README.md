@@ -1,5 +1,9 @@
 # declarative-instructions-single
 
+[![npm version](https://img.shields.io/npm/v/declarative-instructions-single.svg)](https://www.npmjs.com/package/declarative-instructions-single)
+[![GitHub Pages](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://keshavsoft.github.io/declarative-instructions-single/)
+[![GitHub](https://img.shields.io/badge/repo-GitHub-181717)](https://github.com/keshavsoft/declarative-instructions-single)
+
 Named, atomic instructions for building parts of a JSON UI specification.
 
 ## The story
@@ -47,6 +51,12 @@ console.log(bodyInstruction);
 ~~~~
 
 A compatible runner resolves the key, reads the configured source, applies the template function, and writes the result to the destination.
+
+## Links
+
+- [Documentation (GitHub Pages)](https://keshavsoft.github.io/declarative-instructions-single/)
+- [npm package](https://www.npmjs.com/package/declarative-instructions-single)
+- [GitHub repository](https://github.com/keshavsoft/declarative-instructions-single)
 
 ## Source and documentation
 
