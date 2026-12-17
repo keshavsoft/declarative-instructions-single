@@ -1,5 +1,5 @@
 const startFunc = (editorInstances) => {
-    const openButton = document.getElementById("openSpecBaseButtonId");
+    const openButton = document.getElementById("openTemplateKeyButtonId");
     if (!openButton) return;
 
     openButton.addEventListener("click", () => {
