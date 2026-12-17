@@ -99,7 +99,7 @@ const copySelectedJsonButton = (editorInstances) => {
 
 const startFunc = (instructionsSingle, editorInstances) => {
     showSubKeysButton(instructionsSingle, editorInstances);
-    showDefinitionsButton(editorInstances);
+    // showDefinitionsButton(editorInstances);
     copyHeadingLabelButton();
     copySelectedJsonButton(editorInstances);
     openSpecBaseButton(editorInstances);
