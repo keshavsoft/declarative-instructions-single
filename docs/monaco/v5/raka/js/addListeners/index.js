@@ -1,3 +1,5 @@
+import openSpecBaseButton from "./openSpecBaseButton.js";
+
 let jFLocalToInputshowSelectedJsonId = (inMainKey, inSubKey) => {
     let jVarLocalHtmlId = 'showSelectedJsonId';
     let jVarLocalshowSelectedJsonId = document.getElementById(jVarLocalHtmlId);
@@ -92,24 +94,6 @@ const copySelectedJsonButton = (editorInstances) => {
     copyButton.addEventListener("click", () => {
         const value = editorInstances?.selectedJson?.getValue();
         copyToClipboard(value, copyButton);
-    });
-};
-
-const openSpecBaseButton = (editorInstances) => {
-    const openButton = document.getElementById("openSpecBaseButtonId");
-    if (!openButton) return;
-
-    openButton.addEventListener("click", () => {
-        try {
-            const selectedJson = JSON.parse(editorInstances?.selectedJson?.getValue() || "{}");
-            const baseFromSpec = selectedJson?.baseFromSpec?.trim();
-            if (!baseFromSpec) return;
-
-            const url = `https://keshavsoft.github.io/declarative-spec-base/monaco/v6/raka/?mainKey=${encodeURIComponent(baseFromSpec)}`;
-            window.open(url, "_blank", "noopener");
-        } catch (error) {
-            console.error(error);
-        }
     });
 };
 
